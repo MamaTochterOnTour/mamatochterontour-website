@@ -62,7 +62,7 @@ import appPreview5 from
 ========================================================= */
 
 const APP_STORE_URL =
-  "https://apps.apple.com/de/app/momentry-by-mamatochterontour/id6754201898";
+  "https://apps.apple.com/de/app/id6754201898";
 
 const GOOGLE_PLAY_URL =
   "https://play.google.com/store/apps/details?id=com.mycompany.reisetagebuch";
