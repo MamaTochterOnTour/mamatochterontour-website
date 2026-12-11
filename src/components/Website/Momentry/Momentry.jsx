@@ -285,8 +285,6 @@ function StoreBadges({
       <div className="momentry-store__badges">
         <a
           href={APP_STORE_URL}
-          target="_blank"
-          rel="noopener noreferrer"
           aria-label="Momentry by MamaTochterOnTour im Apple App Store herunterladen"
         >
           <img
@@ -297,8 +295,6 @@ function StoreBadges({
 
         <a
           href={GOOGLE_PLAY_URL}
-          target="_blank"
-          rel="noopener noreferrer"
           aria-label="Momentry by MamaTochterOnTour bei Google Play herunterladen"
         >
           <img
